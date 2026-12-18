@@ -1,17 +1,83 @@
-Hi there 👋 I'm Ahmed Hossam, a Python developer and cybersecurity enthusiast based in Egypt, passionate about software engineering, information security, and building practical technology solutions.
+<div align="center">
 
-My interests span across **Python development**, **cybersecurity**, **networking**, and **artificial intelligence**. I enjoy exploring how software systems work, developing applications, solving technical challenges, and learning how to identify and prevent security vulnerabilities. I'm continuously expanding my knowledge through hands-on projects and practical experimentation.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090f,50:102a43,100:00bcd4&height=200&section=header&text=Ahmed%20Hossam&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Python%20Developer%20%7C%20Cybersecurity&descAlignY=60&descSize=18" width="100%"/>
 
-I've worked on Python projects involving machine learning, optimization, data analysis, and desktop application development. Some of my projects include NeuroGuard AI, an educational machine learning application focused on stroke-risk prediction, and AERO-OPT MILP, a Python-based optimization and scheduling application. I enjoy turning ideas into working applications while improving my software development and problem-solving skills.
+<img src="https://avatars.githubusercontent.com/u/211379566?v=4" width="140" style="border-radius:50%;" />
 
-Outside of software development, I'm particularly interested in cybersecurity and network infrastructure. I'm exploring areas such as **network security**, **Linux**, **SOC operations**, **Blue Team**, and **ethical hacking**, with a strong interest in understanding how systems are protected, monitored, and secured.
+# 👋 Ahmed Hossam
 
-I'm also interested in open-source software and the developer community. I believe that sharing knowledge, building useful projects, and learning from other developers are important parts of becoming a better engineer.
+### 🐍 Python Developer | 🔐 Cybersecurity Enthusiast
 
-You can find my projects and development experiments here on [GitHub](https://github.com/YOUR_USERNAME). Feel free to explore my repositories or connect with me through [LinkedIn](YOUR_LINKEDIN).
+**Software Development • Cybersecurity • Networking • AI**
 
-I'm always looking forward to learning new technologies, collaborating on interesting projects, and developing solutions that combine software engineering with cybersecurity.
+<br>
 
-My long-term goal is to grow as a software engineer specializing in Python development and cybersecurity, while contributing to meaningful technical projects.
+<img src="https://img.shields.io/badge/Python-Developer-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Cybersecurity-Enthusiast-00C853?style=for-the-badge&logo=hackthebox&logoColor=white"/>
+<img src="https://img.shields.io/badge/Linux-Explorer-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
 
-Feel free to reach out if you're interested in Python, cybersecurity, networking, or collaborating on technical projects.
+</div>
+
+---
+
+### 👨‍💻 About Me
+
+Hi there! I'm Ahmed Hossam, a Python developer and cybersecurity enthusiast from Egypt 🇪🇬.
+
+I'm passionate about software engineering, cybersecurity, and exploring the technologies that power modern applications and systems.
+
+My main interests include **Python Development**, **Cybersecurity**, **Networking**, and **Artificial Intelligence**. I enjoy building practical applications, experimenting with different technologies, and continuously improving my technical skills.
+
+I'm particularly interested in understanding how systems work, identifying security vulnerabilities, and developing solutions that combine software engineering with security.
+
+### 🛠️ Tech Toolbox
+
+- **Programming:** Python, C++, Java, JavaScript.
+- **Cybersecurity:** Security Fundamentals, SOC, Blue Team.
+- **Networking:** Networking Fundamentals, CCNA Concepts.
+- **Operating Systems:** Linux, Windows.
+- **Tools:** Git, GitHub, VS Code, Jupyter Notebook.
+
+### 🚀 Featured Projects
+
+- **NeuroGuard AI:** An educational machine learning application focused on stroke-risk prediction.
+- **AERO-OPT MILP:** A Python-based optimization and scheduling application.
+- **Python Projects:** Developing applications and exploring automation and data analysis.
+
+### 🎯 Currently Exploring
+
+- Advanced Python Development.
+- Cybersecurity & Ethical Hacking.
+- Network Security.
+- Linux Administration.
+- SOC Operations & SIEM.
+- Machine Learning.
+
+### 📊 GitHub Statistics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=noscopezeft&show_icons=true&theme=tokyonight&hide_border=true" width="49%"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=noscopezeft&layout=compact&theme=tokyonight&hide_border=true" width="49%"/>
+
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=noscopezeft&style=for-the-badge&color=00bcd4&label=PROFILE+VIEWS"/>
+
+</div>
+
+### 🤝 Connect With Me
+
+- **GitHub:** https://github.com/noscopezeft
+- **LinkedIn:** Coming Soon
+
+---
+
+<div align="center">
+
+### 🔐 "Code. Secure. Innovate."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00bcd4,100:09090f&height=100&section=footer" width="100%"/>
+
+</div>
